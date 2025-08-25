@@ -181,7 +181,7 @@ export const LoginPage: React.FC = () => {
                   </div>
                   <div className="flex items-center space-x-2 text-xs">
                     <GraduationCap className="w-4 h-4 text-gray-400" />
-                    <span><strong>Student:</strong> john@student.com / student123</span>
+                    <span><strong>Student:</strong> student@library.com / student123</span>
                   </div>
                 </div>
               </div>
